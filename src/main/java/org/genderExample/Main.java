@@ -1,8 +1,5 @@
-package org.example;
+package org.genderExample;
 
-import org.w3c.dom.ls.LSOutput;
-
-import java.sql.SQLOutput;
 import java.util.*;
 import java.util.stream.Collectors;
 

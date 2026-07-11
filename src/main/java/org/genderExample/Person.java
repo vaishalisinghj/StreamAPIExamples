@@ -1,4 +1,4 @@
-package org.example;
+package org.genderExample;
 
 public class Person {
 
